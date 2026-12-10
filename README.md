@@ -62,7 +62,7 @@ This project is licensed under the MIT License. See the LICENSE file for details
 Citation
 If you use these scripts in your research, please cite our paper:
 Lina Liu. A quantitative stoichiometric timer model reveals Id3 as a non-redundant gatekeeper of neural commitment downstream of BMP-SMAD1/5 signaling. BMC Bioinformatics , Year.
-https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg
+[https://zenodo.org/badge/DOI/10.5281/zenodo.25045824]
 Contact
 For any questions or bug reports, please contact:
 •	Lina Liu
